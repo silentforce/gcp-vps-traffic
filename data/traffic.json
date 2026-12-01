@@ -1,0 +1,36 @@
+{
+  "freeTierGiB": 200,
+  "totalFreeTierGiB": 600,
+  "currentMonth": "2026-12",
+  "updatedAt": "2026-12-01T17:39:22+08:00",
+  "nodes": {
+    "taiwan": {
+      "label": "台湾",
+      "region": "asia-east1",
+      "status": "RUNNING"
+    },
+    "hongkong": {
+      "label": "香港",
+      "region": "asia-east2",
+      "status": "TERMINATED"
+    },
+    "singapore": {
+      "label": "新加坡",
+      "region": "asia-southeast1",
+      "status": "TERMINATED"
+    }
+  },
+  "months": {
+    "2026-12": {
+      "snapshots": [
+        {
+          "date": "2026-12-01",
+          "time": "17:39",
+          "taiwan": 0.0328,
+          "hongkong": 0.0004,
+          "singapore": 0.0004
+        }
+      ]
+    }
+  }
+}

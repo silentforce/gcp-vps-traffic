@@ -1,0 +1,4 @@
+.DS_Store
+*.json.key
+*.pem
+__pycache__/

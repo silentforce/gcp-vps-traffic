@@ -2,7 +2,7 @@
   "freeTierGiB": 200,
   "totalFreeTierGiB": 600,
   "currentMonth": "2026-12",
-  "updatedAt": "2026-12-23T03:08:14+08:00",
+  "updatedAt": "2026-12-23T08:20:38+08:00",
   "nodes": {
     "taiwan": {
       "label": "台湾",
@@ -405,6 +405,13 @@
           "date": "2026-12-23",
           "time": "03:08",
           "taiwan": 0.6952,
+          "hongkong": 0.0004,
+          "singapore": 0.0004
+        },
+        {
+          "date": "2026-12-23",
+          "time": "08:20",
+          "taiwan": 0.6966,
           "hongkong": 0.0004,
           "singapore": 0.0004
         }
